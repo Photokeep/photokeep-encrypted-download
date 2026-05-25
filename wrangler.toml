@@ -3,6 +3,6 @@ main = "src/worker.js"
 compatibility_date = "2026-05-23"
 
 [vars]
-API_BASE_URL = "https://example.com"
-TURNSTILE_SITE_KEY = "replace-with-your-turnstile-site-key"
+API_BASE_URL = "https://pub.photokeep.space"
+TURNSTILE_SITE_KEY = "0x4AAAAAADUzDDr8PPeBxMO6"
 VERIFIER_RELEASE_URL = "https://github.com/Photokeep/photokeep-verifier/releases/latest"

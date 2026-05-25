@@ -3,7 +3,7 @@ const HTML = String.raw`<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>How to verify Your Photokeep Photos?</title>
+  <title>Verify Your Photokeep Photos?</title>
   <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAGe0lEQVR42t1XaWxUVRQ+9777lrZDO21ZAgiELWJBMDTGECBTMMZYGtToNFEhGqLGHyYkGhKNMZP+0BgSfxlj5I8hxiVTtWkgKNEwNAhGkCoRmqgsAilbO522s3Tee3fx3DdDp8sABU1InOlberfznXO+8907DO7yh91tAHSqA+NRMGQkwoILgEzslxKITACTiQhTcTCmui6ZyiAZA0rbQI5tUwiItIMI3tEgaS28j/aXabsjANpbDJPqW7PwQWKRR7Eh46Vzn8357Uqf1BHUN7zLPdW1hFY/hy1hUHw/ab5yTEcF+9QdA9Dhpl1dvG/9oh3VjrWTUQL4B0mXD1LPb6o7/PeJYNx3s5cRxbogzGaCRHvot0j7b7FNve/qtNANwG+LA9pr2dhoauMDjYvm2xbbmVMSUpz7SU+4NTYLK4t9OeqFxPdqND7EXRgWPoxIMELsHbVv7kptXMUbLB2NKQEoRBQUPX7cPwlgiRDdbjMKQilOgJiEgD3kcz/ssGVX5y9aq07NeghCxio5LNBLYgMhJijl61ApAtsDgK09nk5FORCsjHGZWrUgLGvNXbjIY4zSUJpLXIsEY4sJxdziWlV0JeRMBoxM8ARBZHCOYWxT385rUSDjcKH3NVzcn8iLiToQdIiw+XV9pbUx5XHwlFJ0DFdICQRCInXgycpCrxpPKUSMXFAIbiaps19VZF49wMVnJyxRAh6UGnYk1yxaYZp0Y9L10W8YZ1xNQqtDfVOKE6SfhD4uCSHPyM4ZS4KKiZVm0cmkEGZxdUw3EFU0rMqB4JDGIf4tCp0G07QnhFUHbbFyJGwrrF370/lf0fff621mKAVuYAazogKKjF4FHFxl8Z4vBQRnjPti6YBykSsGcHkW8pdPFK1OToEO//XQKI9Hk3n/XL1j2mGswZBlGlWWSStNRh2GtKSGqRPm4QPTzHSSlGa/hcy0dZ3g08Gr0kBZYjZkRQ5xb9HKqBWSjgkkuUEZoqQvcJqG+p8E02gCas5H7lZyatg+oRXKMKZVWmyh7B1uo7usxVitWyAjkrhuvhAx9JwQDyPQh88jKU9+WLf58oVy8jxZHGKSqjYqg45utRQujDTOylyrd6SbNXx+NTQyPHBv3x9q7eWe+2yzf/WS5sOSSfnzGWWc74UKGKZmnatofR73ozPEOp1oOXBEm0FIlNDx+8lkAGgc0PjcXSfuqXTMLyynYh2xbM1HVFhMKWqN9D0QUuZ9u8rJcrq7MfRUHaM1zQxkmmplMIhJUbg0gynOwZFZnPVBx6YDbxZDTMpyAHuINg6xBKtyrP1W7fR1vudyLz3E/fQgF5lBoUYykqDSMinMGodBdZYdm86yf02vdwwbIGwhDwyhqSukygspXCmJYVZNmzntjcf3PvyRthL9KkrLS3GcBO+LF85oNkLVDf5g0sNcMvREkwyf1ECi0aAkCZESRSIPzgBGNiu4pjyqnNJlEESVFjZRoAhD5vpcxajxyiOd6xe2t7aLWDkdiJw6WEwHDZeyQ0azpMYpgCKjQqSFUquFGjN4jGKgFiFoJQ3LQD7DbN3WszxKJgHogoMBQUakSIjssKCOY+G/vhonsST4XgckleHpqNxMh3C2Z6KmcI+n+lPuSd3W/nS7LCNEbRLicePStvsvcqGiIp/PUKfKLKyhxspvwVvcVYSqGFYlVyeLoJaEasviPsf88BePbj06HI1HjRuQED+trUJXwtkXGjoyucwskcu8TZhJiuo3dkei0h2BZI6c5oomQalxRq8/pZJ+dij7XiaXXrKnJfFNTMao5sAtT0SRhGRdG2hwiln6ac9VysyZWILF0xlwatlMurnTf25dvrRlX2RdVUXVITGizwMBYTVcboVMNpLNd3Y0//BEwH70fKLxG56ItPHGj38JNiV0roPVTNdYUXUV1xVBnRBKuwq2lL3NXT+6OS/h1Np4KgBPG9cRwvMjjuGfFIw3WOWM3/RYfvyl1UEE0uC97vVd+p7aFaZRGWI6Ge5g/46zz6/4PJKIBeeJlEi15gZyx8wQs8xpjBkVlGZTuff3tBzsjMV02Hu8OzsV4+SAnFofdveswbzO8fJu94WXHziHJEQ/qdJ5baOFMZv2bGjGg+scIfzuvZsPdf83vwtkYVvQxq43ReMK80lECSeCKAItqXoJ2L/+YVJQyrgROTWDdEFEBpJdZi0kGr024xppijTJqRi/PQD/1x+ndx3AP1gJEaP8CbCGAAAAAElFTkSuQmCC">
   <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" defer></script>
   <style>
@@ -339,7 +339,7 @@ const HTML = String.raw`<!doctype html>
     <section class="hero">
       <div>
         <p class="eyebrow">Photokeep encrypted originals</p>
-        <h1>How to verify Your Photokeep Photos?</h1>
+        <h1>Verify Your Photokeep Photos</h1>
         <p class="subtitle">Enter a Photo ID to download the encrypted original file. Use Photokeep Verifier with your personal key to decrypt and preview it on your own device.</p>
       </div>
       <div class="trust" aria-label="Privacy notes">
